@@ -1,8 +1,12 @@
 import hashlib
+import os
 from datetime import datetime, timedelta
 from jose import jwt
+from dotenv import load_dotenv
 
-SECRET_KEY = "mysecretkey123"
+load_dotenv()
+
+SECRET_KEY = os.getenv("SECRET_KEY")
 ALGORITHM = "HS256"
 ACCESS_TOKEN_EXPIRE_MINUTES = 60
 

@@ -1,3 +1,5 @@
+from dotenv import load_dotenv
+load_dotenv()
 from fastapi import FastAPI
 from sqladmin import Admin
 from starlette.middleware.sessions import SessionMiddleware
@@ -20,6 +22,7 @@ from api.order_api import router as order_router
 from api.customer_api import router as customer_router
 from api.dashboard_api import router as dashoard_router
 from api.login_api import router as login_router   # เพิ่ม JWT Login
+
 
 
 app = FastAPI(
